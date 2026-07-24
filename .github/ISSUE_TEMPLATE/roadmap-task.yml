@@ -1,0 +1,57 @@
+name: Roadmap task
+description: Track a scoped implementation, planning, validation, or migration task.
+title: "[Roadmap] "
+labels:
+  - roadmap
+body:
+  - type: dropdown
+    id: lane
+    attributes:
+      label: Program lane
+      options:
+        - A — PAD publication and portfolio adoption
+        - B — SDD-Core v3.0.0
+        - C — CENTCOM governance and Phase 2
+        - D — Agent Workflow governance and walking skeleton
+        - Cross-project integration
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: State the bounded outcome and why it is needed.
+    validations:
+      required: true
+
+  - type: textarea
+    id: authority
+    attributes:
+      label: Authority and scope
+      description: Identify the directive, repository, paths, base commit, exclusions, and stop conditions.
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Link prerequisite issues, decisions, gates, and immutable artifacts.
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List measurable completion and validation conditions.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Required evidence
+      description: Name the tests, hashes, reviews, screenshots, or recovery evidence required.
+    validations:
+      required: true
+

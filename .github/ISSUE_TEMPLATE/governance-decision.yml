@@ -1,0 +1,47 @@
+name: Governance decision
+description: Record a decision, risk disposition, exception, or authority question.
+title: "[Governance] "
+labels:
+  - governance
+  - decision
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Decision required
+      description: State the exact question without embedding an assumed answer.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and evidence
+      description: Cite repositories, commits, paths, versions, digests, and related issues.
+    validations:
+      required: true
+
+  - type: textarea
+    id: options
+    attributes:
+      label: Options and tradeoffs
+      description: Describe the viable choices and their consequences.
+    validations:
+      required: true
+
+  - type: input
+    id: authority
+    attributes:
+      label: Required decision authority
+      placeholder: Agent Zero or named delegated authority
+    validations:
+      required: true
+
+  - type: textarea
+    id: closure
+    attributes:
+      label: Closure evidence
+      description: Define the exact durable record required to close this issue.
+    validations:
+      required: true
+

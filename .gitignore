@@ -1,0 +1,13 @@
+# Office temporary and lock files
+~$*.xlsx
+*.tmp.xlsx
+
+# Local tooling
+.venv/
+__pycache__/
+*.pyc
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
