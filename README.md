@@ -32,7 +32,7 @@ issue and must be dispositioned before PAD-001 ratification.
 - Use `feature/`, `docs/`, or `fix/` branch prefixes.
 - Require at least one approving review and successful document validation.
 - Use GitHub Issues for work items, decisions, risks, and dependencies.
-- Use the organization Project for roadmap sequencing and progress.
+- Use the linked GitHub Project for roadmap sequencing and progress.
 - Update `FOUNDATIONAL_ARTIFACTS.sha256` in the same pull request whenever a
   foundational artifact changes.
 
@@ -40,10 +40,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the complete workflow.
 
 ## Access model
 
-| GitHub team | Repository role | Intended responsibility |
+| Access group | Repository role | Intended responsibility |
 |---|---|---|
-| `sdd-over-watch-maintainers` | Maintain | Repository settings, releases, triage, and merge stewardship |
-| `sdd-over-watch-contributors` | Write | Feature branches and proposed document changes |
-| `sdd-over-watch-reviewers` | Triage | Independent reviews, issue triage, and pull-request feedback |
+| `@hanax-ai` | Owner | Repository settings, releases, triage, and merge stewardship |
+| Maintainers | Maintain | Day-to-day stewardship and approved merges |
+| Contributors | Write | Feature branches and proposed document changes |
+| Reviewers | Triage | Independent reviews, issue triage, and pull-request feedback |
 
-Team membership is managed by the HANA-X organization owners.
+Because this repository is in the `hanax-ai` user namespace, role-based access
+is assigned directly to named collaborators rather than GitHub organization
+teams.
