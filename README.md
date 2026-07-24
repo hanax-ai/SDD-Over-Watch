@@ -44,7 +44,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the complete workflow.
 |---|---|---|
 | `sdd-over-watch-maintainers` | Maintain | Repository settings, releases, triage, and merge stewardship |
 | `sdd-over-watch-contributors` | Write | Feature branches and proposed document changes |
-| `sdd-over-watch-reviewers` | Write | Independent reviews and pull-request approvals |
+| `sdd-over-watch-reviewers` | Triage | Independent reviews, issue triage, and pull-request feedback |
 
 Team membership is managed by the HANA-X organization owners.
-
