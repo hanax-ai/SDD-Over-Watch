@@ -34,6 +34,27 @@ Every pull request must:
 
 Authors may not satisfy the required review of their own pull request.
 
+## Automated review findings
+
+CodeRabbit findings are advisory review evidence. They do not create human
+authority, approve scope, or authorize implementation.
+
+- Keep line-specific findings in their pull-request review threads.
+- Verify each finding against the current commit before changing an artifact.
+- Fix a valid finding in the current pull request when scope and authority
+  permit.
+- Do not create issues for invalid, duplicate, outdated, or already resolved
+  findings.
+- When a verified finding cannot be fixed in the current pull request, create
+  one deduplicated issue with the `CodeRabbit carryover finding` form. Include
+  the originating pull request and thread, CodeRabbit run ID, severity, owner,
+  reason for deferral, required authority, closure criteria, and evidence.
+- Keep the review thread open until the correction is verified or the
+  carryover issue is accepted and linked.
+- Do not invoke CodeRabbit Autofix, direct commits, generated tests, or a
+  stacked fix pull request without an authenticated, scope-specific Agent Zero
+  directive.
+
 ## Artifact integrity
 
 When a foundational artifact changes:
@@ -53,4 +74,3 @@ Use the repository issue forms for roadmap tasks and governance decisions.
 Apply the appropriate project lane, milestone, priority, owner, dependencies,
 acceptance criteria, and evidence requirements. Add accepted work to the
 SDD-Over-Watch Roadmap Project.
-
