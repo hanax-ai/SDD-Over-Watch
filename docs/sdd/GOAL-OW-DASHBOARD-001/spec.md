@@ -194,7 +194,14 @@ As a keyboard, screen-reader, low-vision, or mobile user, I can use every v1 vie
 
 ### Security and privacy
 
-- **NFR-003:** No secret, token, credential-bearing URL, private source content, or personal data beyond approved public role identities may be committed or delivered to the browser.
+- **NFR-003:** No secret, token, credential-bearing URL, private source
+  content, or personal data outside the approved public identity fields in
+  `docs/governance/agent-roster.md` may be committed or delivered to the
+  browser. Agent Zero is the approving authority. The only permitted identity
+  fields are `Identity`, `Type`, `Assigned role`, and `Current authorization`.
+  Ingestion must redact and report every other identity field, and release
+  validation must fail if unapproved personal data reaches the generated
+  snapshot or browser-delivered content.
 - **NFR-004:** Dependency, static-analysis, and secret-scanning findings rated as release blocking by repository policy must be resolved or explicitly accepted by the proper human authority before release.
 
 ### Determinism and integrity
@@ -230,20 +237,29 @@ As a keyboard, screen-reader, low-vision, or mobile user, I can use every v1 vie
 
 ## 8. Governed planning inputs
 
-| Artifact | Repository path | SHA-256 or immutable identity | Use in this specification |
-|---|---|---|---|
-| PAD-001 RC1 | `program-architecture-decision-three-independent-projects-1.0.0-rc.1-codex.md` | `062421D280F84B6298695764937927B16CC8959D1DBEFB31F49A305719088AE2` | Accepted program direction, authority, ownership, and lifecycle boundaries |
-| Three-project roadmap RC1 | `three-project-program-roadmap-1.0.0-rc.1-codex.md` | `2F2D3970B4B342559A6D711E5965B5F1DE52E91F1C556519BF0621A77A965692` | Program sequencing and gate definitions |
-| PAD-001 RAID log | `PAD-001-RC1-RAID-Log-2026-07-24.xlsx` | `F493CA1F766C1B54E691E1FEEC2C78006EC2909EB369A3989B625FCCC6A1F6C8` | Open methodology, ratification, and evidence dependencies |
-| Project classification | `docs/governance/project-classification.md` | Same review branch and commit as this specification | Over-Watch admission and ownership boundary |
-| Authority order | `docs/governance/authority-order.md` | Same review branch and commit as this specification | Human authority and gate requirements |
-| SDD-Core adoption record | `docs/governance/sdd-core-adoption.md` | Same review branch and commit as this specification | Compatible-baseline dependency and planning hold |
-| ADR-OW-001 | `docs/decisions/ADR-OW-001-git-authoritative-read-only-snapshot.md` | Same review branch and commit as this specification | Git authority and read-model boundary |
-| ADR-OW-002 | `docs/decisions/ADR-OW-002-no-operational-database-v1.md` | Same review branch and commit as this specification | v1 persistence boundary |
+The immutable evidence manifest is
+`docs/sdd/GOAL-OW-DASHBOARD-001/evidence-manifest.md`. It records the source
+repository URL, exact commit, artifact path, and SHA-256 digest for every row,
+including this specification and the public identity allowlist. The manifest is
+created after these authority-bearing files are committed so it can bind their
+final bytes without a self-referential digest.
+
+| Manifest ID | Artifact | Use in this specification |
+|---|---|---|
+| `OW-EV-001` | PAD-001 RC1 | Accepted program direction, authority, ownership, and lifecycle boundaries |
+| `OW-EV-002` | Three-project roadmap RC1 | Program sequencing and gate definitions |
+| `OW-EV-003` | PAD-001 RAID log | Open methodology, ratification, and evidence dependencies |
+| `OW-EV-004` | Project classification | Over-Watch admission and ownership boundary |
+| `OW-EV-005` | Authority order | Human authority and gate requirements |
+| `OW-EV-006` | SDD-Core adoption record | Compatible-baseline dependency and planning hold |
+| `OW-EV-007` | ADR-OW-001 | Git authority and read-model boundary |
+| `OW-EV-008` | ADR-OW-002 | v1 persistence boundary |
+| `OW-EV-009` | Agent roster and public identity display allowlist | Permitted public identity fields and authorization boundaries |
+| `OW-EV-010` | This specification | Review-candidate identity for Gate 1 consideration |
 
 The three foundational artifacts remain release-candidate planning evidence in this repository. Their presence does not make Over-Watch the canonical PAD repository or grant implementation authority.
 
-## 9. Initial accepted implementation input
+## 9. Initial candidate implementation input
 
 The Lovable R2 prototype is a candidate implementation input preserved at:
 

@@ -8,7 +8,8 @@ Before changing this repository, read:
 2. `docs/governance/project-classification.md`
 3. `docs/governance/sdd-core-adoption.md`
 4. The applicable accepted architecture decision under `docs/decisions/`
-5. The active feature `spec.md`, then its approved `plan.md`, then its approved `tasks.md`
+5. The active feature `spec.md`; read its approved `plan.md` and `tasks.md`
+   only when those artifacts exist and the applicable gate authorizes them
 6. Any more-specific `AGENTS.md` governing the files being changed
 
 ## Authority boundary
