@@ -28,11 +28,15 @@ Every pull request must:
 3. Identify affected artifacts and authority boundaries.
 4. Include validation evidence and any required digest updates.
 5. Describe rollback or supersession behavior when applicable.
-6. Receive at least one approving review.
+6. Capture Codex and CodeRabbit review evidence and record the disposition of
+   accepted findings.
 7. Pass the `validate` status check.
 8. Resolve all review conversations before merge.
 
-Authors may not satisfy the required review of their own pull request.
+No separate approving review is required. An authenticated merge through Agent
+Zero's registered GitHub account is the durable repository-acceptance act.
+Reviews, checks, and merge state remain evidence and cannot grant Gate 1,
+Gate 2, implementation, release, or deployment authority.
 
 ## Automated review findings
 
