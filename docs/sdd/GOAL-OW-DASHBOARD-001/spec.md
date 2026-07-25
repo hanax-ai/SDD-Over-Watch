@@ -290,7 +290,7 @@ This input establishes a visual and interaction baseline. It does not retroactiv
 | Q-006 | Where does the Gantt appear? | Between Phase Timeline and Goals & Work Packages. | Agent Zero-approved requirement | Resolved |
 | Q-007 | Which platform certifies visual regression? | Linux Chromium; Windows and macOS receive functional and accessibility validation. | Agent Zero-approved Q&A | Resolved |
 | Q-008 | Who executes implementation? | Claude Code — SDD-Over-Watch using Fable 5, after Gate 2, with Codex coordination and review. | Agent Zero | Resolved |
-| Q-009 | May planning proceed under SDD-Core v2.1.0 despite the v3 pivot dependency? | No effective adoption or Gate 1 is claimed. A compatible v3 release or separately approved transitional profile is required. | Current RAID and adoption record | Resolved |
+| Q-009 | May planning proceed under SDD-Core v2.1.0 despite the v3 pivot dependency? | No. Agent Zero selected the v3-first path. A compatible v3 release and effective Over-Watch adoption are required before Gate 1. | Agent Zero; current RAID and adoption record | Resolved |
 
 ## 13. Review and Gate 1 entry criteria
 
@@ -299,7 +299,7 @@ This specification is ready for Gate 1 consideration only when:
 - All clarification rows remain resolved.
 - Independent review reports no blocking contradiction or untestable requirement.
 - The project classification, authority order, and relevant architecture decisions receive durable protected-PR acceptance.
-- A compatible SDD-Core v3.0.0 or later baseline is installed and its adoption record is effective, or Agent Zero explicitly approves a transitional adoption profile with immutable scope and supersession.
+- A compatible SDD-Core v3.0.0 or later baseline is installed and its adoption record is effective.
 - The reviewed specification commit, path, version, and SHA-256 digest are recorded.
 - Agent Zero issues an authenticated Gate 1 directive naming the planning scope and exclusions.
 

@@ -49,10 +49,12 @@ The adoption manifest must record:
 Until compatible adoption is effective:
 
 - Governance records and `spec.md` may be drafted and independently reviewed.
-- The specification may not pass Gate 1 unless Agent Zero either confirms the compatible v3 adoption or separately approves an explicit transitional profile.
+- The specification may not pass Gate 1 until the compatible v3 adoption is effective.
 - `plan.md` and `tasks.md` must not be authored as approved lifecycle artifacts.
 - Gate 2 and substantive implementation are prohibited.
 - The accepted Lovable R2 source remains an immutable candidate implementation input, not retrospective implementation authority.
+
+Agent Zero selected the v3-first path on 2026-07-24. No transitional v2.1.0 adoption profile will be used for Over-Watch.
 
 ## Tailoring policy
 
