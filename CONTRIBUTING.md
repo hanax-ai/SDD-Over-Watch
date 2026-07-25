@@ -28,11 +28,38 @@ Every pull request must:
 3. Identify affected artifacts and authority boundaries.
 4. Include validation evidence and any required digest updates.
 5. Describe rollback or supersession behavior when applicable.
-6. Receive at least one approving review.
+6. Capture Codex and CodeRabbit review evidence and record the disposition of
+   accepted findings.
 7. Pass the `validate` status check.
 8. Resolve all review conversations before merge.
 
-Authors may not satisfy the required review of their own pull request.
+No separate approving review is required. Agent Zero's registered GitHub
+account must bind an explicit acceptance directive to the exact pull-request
+head as part of the authenticated acceptance merge. That coupled record is the
+durable repository-acceptance act; a merge event alone is not. Reviews, checks,
+and merge state remain evidence and cannot grant Gate 1, Gate 2,
+implementation, release, or deployment authority.
+
+## Automated review findings
+
+CodeRabbit findings are advisory review evidence. They do not create human
+authority, approve scope, or authorize implementation.
+
+- Keep line-specific findings in their pull-request review threads.
+- Verify each finding against the current commit before changing an artifact.
+- Fix a valid finding in the current pull request when scope and authority
+  permit.
+- Do not create issues for invalid, duplicate, outdated, or already resolved
+  findings.
+- When a verified finding cannot be fixed in the current pull request, create
+  one deduplicated issue with the `CodeRabbit carryover finding` form. Include
+  the originating pull request and thread, CodeRabbit run ID, severity, owner,
+  reason for deferral, required authority, closure criteria, and evidence.
+- Keep the review thread open until the correction is verified or the
+  carryover issue is accepted and linked.
+- Do not invoke CodeRabbit Autofix, direct commits, generated tests, or a
+  stacked fix pull request without an authenticated, scope-specific Agent Zero
+  directive.
 
 ## Artifact integrity
 
@@ -53,4 +80,3 @@ Use the repository issue forms for roadmap tasks and governance decisions.
 Apply the appropriate project lane, milestone, priority, owner, dependencies,
 acceptance criteria, and evidence requirements. Add accepted work to the
 SDD-Over-Watch Roadmap Project.
-

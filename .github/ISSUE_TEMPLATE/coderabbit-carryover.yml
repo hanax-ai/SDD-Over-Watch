@@ -1,0 +1,84 @@
+name: CodeRabbit carryover finding
+description: Track one verified CodeRabbit finding that cannot be resolved in its originating pull request.
+title: "[CodeRabbit] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only after a human or coordinating agent verifies the finding and confirms that the current pull request cannot resolve it within scope and authority.
+
+  - type: input
+    id: originating-pr
+    attributes:
+      label: Originating pull request
+      description: Provide the full GitHub pull-request URL.
+      placeholder: https://github.com/hanax-ai/SDD-Over-Watch/pull/14
+    validations:
+      required: true
+
+  - type: input
+    id: review-thread
+    attributes:
+      label: CodeRabbit review thread
+      description: Provide the direct URL to the unresolved review thread or comment.
+    validations:
+      required: true
+
+  - type: input
+    id: run-id
+    attributes:
+      label: CodeRabbit run ID
+      description: Copy the exact run ID from the CodeRabbit review.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Verified severity
+      options:
+        - Blocking
+        - Major
+        - Minor
+    validations:
+      required: true
+
+  - type: textarea
+    id: finding
+    attributes:
+      label: Verified finding
+      description: State the defect, affected artifact or behavior, and evidence that confirms it remains valid.
+    validations:
+      required: true
+
+  - type: textarea
+    id: deferral
+    attributes:
+      label: Reason for carryover
+      description: Explain why the originating pull request cannot safely resolve the finding.
+    validations:
+      required: true
+
+  - type: input
+    id: owner
+    attributes:
+      label: Accountable owner
+      description: Name the role or registered identity responsible for disposition.
+    validations:
+      required: true
+
+  - type: textarea
+    id: authority
+    attributes:
+      label: Required authority
+      description: Identify the directive, gate, decision, or human approval required before remediation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: closure
+    attributes:
+      label: Closure criteria and evidence
+      description: Define the exact correction, validation, review, and immutable evidence required to close the issue.
+    validations:
+      required: true
