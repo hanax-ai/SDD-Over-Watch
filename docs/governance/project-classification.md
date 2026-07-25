@@ -53,4 +53,8 @@ Any later database proposal is an Over-Watch-owned architecture change requiring
 
 ## Effective governance date
 
-The classification becomes durable repository policy when this record is approved through the protected pull-request process. It does not grant Gate 1, Gate 2, merge, release, or deployment authority.
+The classification becomes durable repository policy when the registered Agent
+Zero account binds explicit acceptance to the exact pull-request head as part
+of the authenticated acceptance merge. No separate approving review is
+required, and a merge event alone is not acceptance. This repository-acceptance
+act does not grant Gate 1, Gate 2, release, or deployment authority.

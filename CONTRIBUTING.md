@@ -33,10 +33,12 @@ Every pull request must:
 7. Pass the `validate` status check.
 8. Resolve all review conversations before merge.
 
-No separate approving review is required. An authenticated merge through Agent
-Zero's registered GitHub account is the durable repository-acceptance act.
-Reviews, checks, and merge state remain evidence and cannot grant Gate 1,
-Gate 2, implementation, release, or deployment authority.
+No separate approving review is required. Agent Zero's registered GitHub
+account must bind an explicit acceptance directive to the exact pull-request
+head as part of the authenticated acceptance merge. That coupled record is the
+durable repository-acceptance act; a merge event alone is not. Reviews, checks,
+and merge state remain evidence and cannot grant Gate 1, Gate 2,
+implementation, release, or deployment authority.
 
 ## Automated review findings
 

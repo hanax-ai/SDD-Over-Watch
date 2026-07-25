@@ -67,3 +67,9 @@ No implementation starts without Gate 2. A change to frozen scope, task content,
 ## Repository evidence
 
 Protected branches, pull requests, reviews, checks, commits, releases, and digests provide durable evidence only when they are bound to the proper authority. Evidence without authority is not approval; authority without exact scope and immutable evidence is not execution-ready.
+
+For repository acceptance, no separate approving review is required. The
+registered Agent Zero account must bind an explicit acceptance directive to the
+exact pull-request head as part of the authenticated acceptance merge. That
+coupled record is durable repository acceptance. A merge event without that
+authenticated, scope-specific acceptance remains evidence only.

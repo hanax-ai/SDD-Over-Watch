@@ -46,7 +46,11 @@ Repository-local governance:
 
 - Protect `main`; changes enter through pull requests.
 - Use `feature/`, `docs/`, or `fix/` branch prefixes.
-- Require at least one approving review and successful document validation.
+- Require successful `validate`, resolved review conversations, and recorded
+  Codex and CodeRabbit review disposition; no separate approving review is
+  required.
+- Require the registered Agent Zero account to bind explicit acceptance to the
+  exact pull-request head when performing the acceptance merge.
 - Use GitHub Issues for work items, decisions, risks, and dependencies.
 - Use the linked GitHub Project for roadmap sequencing and progress.
 - Update `FOUNDATIONAL_ARTIFACTS.sha256` in the same pull request whenever a
